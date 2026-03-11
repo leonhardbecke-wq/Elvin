@@ -80,7 +80,7 @@ void MX_USB_HOST_Process(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-void Set_Servo_Angle (TIM_HandleTypDef *htim, uint32_t channel, uint8_t angle){
+void Set_Servo_Angle (TIM_HandleTypeDef *htim, uint32_t channel, uint8_t angle){
 	//Map angle (0-180) to pulse width (40-200 counts)
 	uint32_t pulse_length = 210 + (angle*(200-40)/180);
 	__HAL_TIM_SET_COMPARE(htim, channel, pulse_lenght);
@@ -165,11 +165,11 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
     /* USER CODE BEGIN 3 */
 	for(uint8_t angle=0; angle<=180; angle+=10){
 		Set_Servo_Angle(&htim9, TIM_CHANNEL_1, angle);
-		HAL_DEALY(100);
+		HAL_Delay(100);
     }
 	for(uint8_t angle=180; angle<=180; angle-=10){
 		Set_Servo_Angle(&htim9, TIM_CHANNEL_1, angle);
-		HAL_DEALY(100);
+		HAL_Delay(100);
     }
   }
   /* USER CODE END 3 */

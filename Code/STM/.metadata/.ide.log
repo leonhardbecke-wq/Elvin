@@ -2917,3 +2917,578 @@ java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()"
 2026-03-11 20:08:24,434 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
 2026-03-11 20:08:24,441 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
 2026-03-11 20:39:58,313 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-03-11 20:46:05,044 [INFO] Activator:176 - 
+
+
+2026-03-11 20:46:05,045 [INFO] Activator:177 - !SESSION log4j initialized
+2026-03-11 20:46:09,770 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-03-11 20:46:11,307 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659
+2026-03-11 20:46:11,335 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2026-03-11 20:46:11,336 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2026-03-11 20:46:11,336 [WARN] ApiDb:259 - Overriding images path with different value:  => C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2026-03-11 20:46:13,953 [WARN] ApiFinderProperties:113 - C:\Users\leonh\.stmcufinder\plugins\mcufinder\mcu\mcuFinder.mfd doesn't exist
+2026-03-11 20:46:13,955 [INFO] ApiDb:250 - Set database path to: C:\Users\leonh\.stmcufinder\plugins\mcufinder//mcu/
+2026-03-11 20:46:13,957 [INFO] DbMcusAds:125 - Set database path to: C:\Users\leonh\.stmcufinder\plugins\mcufinder//mcu/
+2026-03-11 20:46:13,962 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\leonh\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-03-11 20:46:14,124 [INFO] RulesReader:64 - Compatibility file has been processed (317 Rules)
+2026-03-11 20:46:14,248 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2026-03-11 20:46:14,248 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2026-03-11 20:46:14,249 [INFO] ApiDb:261 - Set plugin images path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2026-03-11 20:46:14,249 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\leonh\.stmcufinder\plugins\mcufinder/ => C:\Users\leonh\.stmcufinder\plugins\mcufinder
+2026-03-11 20:46:14,249 [INFO] ApiDb:250 - Set database path to: C:\Users\leonh\.stmcufinder\plugins\mcufinder//mcu/
+2026-03-11 20:46:14,249 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\leonh\.stmcufinder\plugins\mcufinder/ => C:\Users\leonh\.stmcufinder\plugins\mcufinder
+2026-03-11 20:46:14,249 [INFO] DbMcusAds:125 - Set database path to: C:\Users\leonh\.stmcufinder\plugins\mcufinder//mcu/
+2026-03-11 20:46:14,250 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\leonh\.stmcufinder\plugins\mcufinder/ => C:\Users\leonh\.stmcufinder\plugins\mcufinder
+2026-03-11 20:46:14,250 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\leonh\.stmcufinder\plugins\mcufinder/ => C:\Users\leonh\.stmcufinder\plugins\mcufinder
+2026-03-11 20:46:14,250 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\leonh\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-03-11 20:46:14,397 [INFO] MainPanel:274 - HeapMemory: 268435456
+2026-03-11 20:46:14,594 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2026-03-11 20:46:14,594 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2026-03-11 20:46:14,594 [INFO] ApiDb:261 - Set plugin images path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2026-03-11 20:46:14,595 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\leonh\.stmcufinder\plugins\mcufinder/ => C:\Users\leonh\.stmcufinder\plugins\mcufinder
+2026-03-11 20:46:14,595 [INFO] ApiDb:250 - Set database path to: C:\Users\leonh\.stmcufinder\plugins\mcufinder//mcu/
+2026-03-11 20:46:14,595 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\leonh\.stmcufinder\plugins\mcufinder/ => C:\Users\leonh\.stmcufinder\plugins\mcufinder
+2026-03-11 20:46:14,595 [INFO] DbMcusAds:125 - Set database path to: C:\Users\leonh\.stmcufinder\plugins\mcufinder//mcu/
+2026-03-11 20:46:14,595 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\leonh\.stmcufinder\plugins\mcufinder/ => C:\Users\leonh\.stmcufinder\plugins\mcufinder
+2026-03-11 20:46:14,595 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\leonh\.stmcufinder\plugins\mcufinder/ => C:\Users\leonh\.stmcufinder\plugins\mcufinder
+2026-03-11 20:46:14,596 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\leonh\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-03-11 20:46:14,625 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659
+2026-03-11 20:46:14,627 [INFO] PluginManage:196 - Search for loadable plugins [exclusion list=, ]
+2026-03-11 20:46:14,628 [INFO] PluginManage:310 - Check plugin analytics
+2026-03-11 20:46:14,959 [INFO] AnalyticsPlugin:253 - Accepted Software Licenses: 
+2026-03-11 20:46:14,959 [INFO] AnalyticsPlugin:255 - Accepted CMSIS Pack Licenses: 
+2026-03-11 20:46:14,960 [INFO] AnalyticsPlugin:257 - Accepted Firmware Licenses: 
+2026-03-11 20:46:14,965 [INFO] PluginManage:359 - Loaded plugin analytics (category:tool,tabindex:-1)
+2026-03-11 20:46:14,965 [INFO] PluginManage:310 - Check plugin cadmodel
+2026-03-11 20:46:14,970 [INFO] CADModel:105 - Init CAD model plugin
+2026-03-11 20:46:14,970 [INFO] PluginManage:359 - Loaded plugin cadmodel (category:power,tabindex:5)
+2026-03-11 20:46:14,970 [INFO] PluginManage:310 - Check plugin clock
+2026-03-11 20:46:14,982 [INFO] PluginManage:359 - Loaded plugin clock (category:base,tabindex:2)
+2026-03-11 20:46:14,982 [INFO] PluginManage:310 - Check plugin ddr
+2026-03-11 20:46:14,985 [INFO] PluginManage:359 - Loaded plugin ddr (category:tool,tabindex:6)
+2026-03-11 20:46:14,985 [INFO] PluginManage:310 - Check plugin filemanager
+2026-03-11 20:46:15,207 [INFO] PluginManage:359 - Loaded plugin filemanager (category:base,tabindex:10)
+2026-03-11 20:46:15,207 [INFO] PluginManage:310 - Check plugin ipmanager
+2026-03-11 20:46:15,231 [INFO] PluginManage:359 - Loaded plugin ipmanager (category:base,tabindex:5)
+2026-03-11 20:46:15,231 [INFO] PluginManage:310 - Check plugin lpbam
+2026-03-11 20:46:15,244 [INFO] PluginManage:359 - Loaded plugin lpbam (category:base,tabindex:0)
+2026-03-11 20:46:15,244 [INFO] PluginManage:310 - Check plugin memorymap
+2026-03-11 20:46:15,263 [INFO] PluginManage:359 - Loaded plugin memorymap (category:base,tabindex:4)
+2026-03-11 20:46:15,263 [INFO] PluginManage:310 - Check plugin pinoutandconfiguration
+2026-03-11 20:46:15,277 [INFO] PluginManage:359 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2026-03-11 20:46:15,278 [INFO] PluginManage:310 - Check plugin pinoutconfig
+2026-03-11 20:46:15,416 [WARN] SupportedApi:132 - Cannot load RTOS API schema: s4s-elt-must-match.1: The content of 'definitions' must match (annotation?, (simpleType | complexType)?, (unique | key | keyref)*)). A problem was found starting at: attribute.
+2026-03-11 20:46:15,615 [INFO] PluginManage:359 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2026-03-11 20:46:15,615 [INFO] PluginManage:310 - Check plugin power
+2026-03-11 20:46:15,626 [INFO] PluginManage:359 - Loaded plugin power (category:power,tabindex:4)
+2026-03-11 20:46:15,626 [INFO] PluginManage:310 - Check plugin projectmanager
+2026-03-11 20:46:15,652 [INFO] PluginManage:359 - Loaded plugin projectmanager (category:projectmanager,tabindex:4)
+2026-03-11 20:46:15,652 [INFO] PluginManage:310 - Check plugin rif
+2026-03-11 20:46:15,664 [INFO] PluginManage:359 - Loaded plugin rif (category:base,tabindex:3)
+2026-03-11 20:46:15,664 [INFO] PluginManage:310 - Check plugin thirdparty
+2026-03-11 20:46:15,831 [INFO] PluginManage:359 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2026-03-11 20:46:15,832 [INFO] PluginManage:310 - Check plugin tools
+2026-03-11 20:46:15,831 [WARN] IntegrityCheckThread:84 - waiting for thirdparty lock release [integrity check]
+2026-03-11 20:46:15,832 [INFO] IntegrityCheckThread:86 - entering critical section [integrity check]
+2026-03-11 20:46:15,833 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [1/15]
+2026-03-11 20:46:15,835 [INFO] PluginManage:359 - Loaded plugin tools (category:base,tabindex:7)
+2026-03-11 20:46:15,835 [INFO] PluginManage:310 - Check plugin tutovideos
+2026-03-11 20:46:16,116 [INFO] PluginManage:359 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2026-03-11 20:46:16,117 [INFO] PluginManage:310 - Check plugin updater
+2026-03-11 20:46:16,155 [INFO] PluginManage:359 - Loaded plugin updater (category:base,tabindex:12)
+2026-03-11 20:46:16,155 [INFO] PluginManage:310 - Check plugin userauth
+2026-03-11 20:46:16,160 [INFO] UserAuth:118 - Init User Auth plugin
+2026-03-11 20:46:16,162 [INFO] PluginManage:359 - Loaded plugin userauth (category:base,tabindex:14)
+2026-03-11 20:46:16,162 [INFO] PluginManage:283 - PluginManage : Loaded plugins [18]
+2026-03-11 20:46:16,526 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2026-03-11 20:46:16,667 [INFO] CADModel:165 - CPN selected for project level
+2026-03-11 20:46:16,668 [INFO] CADModel:114 - Register for checkConnection events
+2026-03-11 20:46:16,691 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,691 [INFO] PluginManager:220 - loadIPPluginJar : add adc
+2026-03-11 20:46:16,696 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,696 [INFO] PluginManager:220 - loadIPPluginJar : add aes
+2026-03-11 20:46:16,700 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,701 [INFO] PluginManager:220 - loadIPPluginJar : add can
+2026-03-11 20:46:16,705 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,705 [INFO] PluginManager:220 - loadIPPluginJar : add comp
+2026-03-11 20:46:16,709 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,709 [INFO] PluginManager:220 - loadIPPluginJar : add cryp
+2026-03-11 20:46:16,713 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,713 [INFO] PluginManager:220 - loadIPPluginJar : add ddr_ctrl_phy
+2026-03-11 20:46:16,716 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,716 [INFO] PluginManager:220 - loadIPPluginJar : add dfsdm
+2026-03-11 20:46:16,723 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,724 [INFO] PluginManager:220 - loadIPPluginJar : add dma
+2026-03-11 20:46:16,727 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,728 [INFO] PluginManager:220 - loadIPPluginJar : add dma3
+2026-03-11 20:46:16,732 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,732 [INFO] PluginManager:220 - loadIPPluginJar : add extmemmanager
+2026-03-11 20:46:16,735 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,735 [INFO] PluginManager:220 - loadIPPluginJar : add fatfs
+2026-03-11 20:46:16,741 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,741 [INFO] PluginManager:220 - loadIPPluginJar : add fmc
+2026-03-11 20:46:16,748 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,749 [INFO] PluginManager:220 - loadIPPluginJar : add freertos
+2026-03-11 20:46:16,751 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,752 [INFO] PluginManager:220 - loadIPPluginJar : add genericplugin
+2026-03-11 20:46:16,754 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,755 [INFO] PluginManager:220 - loadIPPluginJar : add gfxmmu
+2026-03-11 20:46:16,762 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,762 [INFO] PluginManager:220 - loadIPPluginJar : add gic
+2026-03-11 20:46:16,767 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,768 [INFO] PluginManager:220 - loadIPPluginJar : add gpio
+2026-03-11 20:46:16,771 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,772 [INFO] PluginManager:220 - loadIPPluginJar : add gtzc
+2026-03-11 20:46:16,775 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,775 [INFO] PluginManager:220 - loadIPPluginJar : add hash
+2026-03-11 20:46:16,779 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,779 [INFO] PluginManager:220 - loadIPPluginJar : add i2c
+2026-03-11 20:46:16,782 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,782 [INFO] PluginManager:220 - loadIPPluginJar : add i2s
+2026-03-11 20:46:16,786 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,786 [INFO] PluginManager:220 - loadIPPluginJar : add i3c
+2026-03-11 20:46:16,790 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,790 [INFO] PluginManager:220 - loadIPPluginJar : add ipddr
+2026-03-11 20:46:16,797 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,798 [INFO] PluginManager:220 - loadIPPluginJar : add linkedlist
+2026-03-11 20:46:16,802 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,802 [INFO] PluginManager:220 - loadIPPluginJar : add lorawan
+2026-03-11 20:46:16,803 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,803 [INFO] PluginManager:220 - loadIPPluginJar : add ltdc
+2026-03-11 20:46:16,809 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,809 [INFO] PluginManager:220 - loadIPPluginJar : add mdma
+2026-03-11 20:46:16,813 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,813 [INFO] PluginManager:220 - loadIPPluginJar : add nvic
+2026-03-11 20:46:16,818 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,818 [INFO] PluginManager:220 - loadIPPluginJar : add opamp
+2026-03-11 20:46:16,822 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,822 [INFO] PluginManager:220 - loadIPPluginJar : add openamp
+2026-03-11 20:46:16,825 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,826 [INFO] PluginManager:220 - loadIPPluginJar : add pdm2pcm
+2026-03-11 20:46:16,832 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,835 [INFO] PluginManager:220 - loadIPPluginJar : add plateformsettings
+2026-03-11 20:46:16,838 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,838 [INFO] PluginManager:220 - loadIPPluginJar : add quadspi
+2026-03-11 20:46:16,840 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,841 [INFO] PluginManager:220 - loadIPPluginJar : add radio
+2026-03-11 20:46:16,845 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,845 [INFO] PluginManager:220 - loadIPPluginJar : add resmgrutility
+2026-03-11 20:46:16,849 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,849 [INFO] PluginManager:220 - loadIPPluginJar : add sai
+2026-03-11 20:46:16,853 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,854 [INFO] PluginManager:220 - loadIPPluginJar : add spi
+2026-03-11 20:46:16,861 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,861 [INFO] PluginManager:220 - loadIPPluginJar : add stm32_wpan
+2026-03-11 20:46:16,865 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,865 [INFO] PluginManager:220 - loadIPPluginJar : add tim
+2026-03-11 20:46:16,870 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,870 [INFO] PluginManager:220 - loadIPPluginJar : add touchsensing
+2026-03-11 20:46:16,874 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,874 [INFO] PluginManager:220 - loadIPPluginJar : add tracer_emb
+2026-03-11 20:46:16,876 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,877 [INFO] PluginManager:220 - loadIPPluginJar : add ts
+2026-03-11 20:46:16,879 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,879 [INFO] PluginManager:220 - loadIPPluginJar : add tsc
+2026-03-11 20:46:16,881 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,882 [INFO] PluginManager:220 - loadIPPluginJar : add ucpd
+2026-03-11 20:46:16,885 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,886 [INFO] PluginManager:220 - loadIPPluginJar : add usart
+2026-03-11 20:46:16,890 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-03-11 20:46:16,890 [INFO] PluginManager:220 - loadIPPluginJar : add usbx
+2026-03-11 20:46:17,047 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,084 [INFO] RulesReader:64 - Compatibility file has been processed (317 Rules)
+2026-03-11 20:46:17,098 [INFO] RulesReader:64 - Compatibility file has been processed (317 Rules)
+2026-03-11 20:46:17,108 [INFO] CADModel:165 - CPN selected for project level
+2026-03-11 20:46:17,108 [INFO] CADModel:114 - Register for checkConnection events
+2026-03-11 20:46:17,109 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,109 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2026-03-11 20:46:17,298 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,300 [INFO] CADModel:165 - CPN selected for project level
+2026-03-11 20:46:17,300 [INFO] CADModel:114 - Register for checkConnection events
+2026-03-11 20:46:17,300 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,300 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2026-03-11 20:46:17,304 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,494 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,517 [INFO] DbMcusAds:53 - JSON generation date=Thu Sep 30 08:55:09 CEST 2021 (1632984909247)
+2026-03-11 20:46:17,517 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,559 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2026-03-11 20:46:17,686 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,688 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,688 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,689 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2026-03-11 20:46:17,690 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-03-11 20:46:17,781 [ERROR] Updater:1198 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2026-03-11 20:46:17,784 [INFO] Updater:1134 - Updater Version found : 6.15.0
+2026-03-11 20:46:17,807 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659
+2026-03-11 20:46:18,845 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [2/15]
+2026-03-11 20:46:19,401 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Mar 11, 2026 8:46:19 PM java.util.prefs.WindowsPreferences <init>
+2026-03-11 20:46:19,402 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not open/create prefs root node Software\JavaSoft\Prefs at root 0xffffffff80000002. Windows RegCreateKeyEx(...) returned error code 5.
+2026-03-11 20:46:19,402 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-03-11 20:46:19,416 [INFO] MainUpdater:525 - Copy updater definitions from MX database
+2026-03-11 20:46:19,454 [INFO] MainUpdater:558 - Copy flag file definitions from MX database
+2026-03-11 20:46:19,498 [INFO] MainUpdater:574 - Copy thirdparty index definitions from MX database
+2026-03-11 20:46:19,500 [INFO] MainUpdater:593 - Copy default thirdparty db definitions from MX database
+2026-03-11 20:46:19,671 [INFO] MainUpdater:2872 - connection check result : 10
+2026-03-11 20:46:19,671 [INFO] MainUpdater:3604 - Updater definition file requires update
+2026-03-11 20:46:19,673 [INFO] MainUpdater:289 - Updater Check For Update Now.
+2026-03-11 20:46:19,673 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.150
+2026-03-11 20:46:19,682 [INFO] McuFinderGlobals:63 - Set McuFinder mode to 2 (CubeIDE integrated)
+2026-03-11 20:46:19,683 [INFO] UserAuth:171 - activating auth plugin
+2026-03-11 20:46:19,685 [INFO] UserAuth:487 - Internet connection configuration mode: 1
+2026-03-11 20:46:19,705 [INFO] JxBrowserEngine:152 - Initiate JxBrowser Engine with user profile folder
+2026-03-11 20:46:19,794 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:19,795 [INFO] ServerAccessManage:509 - Download File updaters.zip
+2026-03-11 20:46:19,941 [INFO] FileExtend:248 - Unzip File : updaters.zip
+2026-03-11 20:46:19,941 [INFO] FileExtend:263 - Standard Zip Deflate
+2026-03-11 20:46:20,860 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:20,860 [INFO] ServerAccessManage:509 - Download File PacksControlFlags.xml
+2026-03-11 20:46:21,009 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:21,010 [INFO] ServerAccessManage:509 - Download File cubemx.pidx
+2026-03-11 20:46:21,144 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:21,144 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-ATR-ASTRA1.pdsc
+2026-03-11 20:46:21,668 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:21,668 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-ATR-SIGFOX1.pdsc
+2026-03-11 20:46:21,838 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:21,838 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-STBOX1.pdsc
+2026-03-11 20:46:21,847 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:21,847 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [1/15]
+2026-03-11 20:46:22,093 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:22,093 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-FLIGHT1.pdsc
+2026-03-11 20:46:22,502 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:22,502 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-MOTENV1.pdsc
+2026-03-11 20:46:22,955 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:22,955 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-MOTENVWB1.pdsc
+2026-03-11 20:46:23,284 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:23,284 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-SMARTAG2.pdsc
+2026-03-11 20:46:23,414 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:23,415 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.FP-SNS-STAIOTCFT.pdsc
+2026-03-11 20:46:23,609 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:23,609 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AI.pdsc
+2026-03-11 20:46:24,618 [INFO] WebApp:169 - Instantiating new browser for Auth
+2026-03-11 20:46:24,848 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:24,848 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [2/15]
+2026-03-11 20:46:25,158 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:25,158 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-ALS.pdsc
+2026-03-11 20:46:25,320 [INFO] WebApp:463 - Apply proxy settings
+2026-03-11 20:46:25,320 [INFO] WebApp:548 - Chromium requires no authentication
+2026-03-11 20:46:25,331 [INFO] WebApp:491 - Direct internet connection detected
+2026-03-11 20:46:25,358 [INFO] WebApp:900 - Register for checkConnection events
+2026-03-11 20:46:25,360 [INFO] WebApp:463 - Apply proxy settings
+2026-03-11 20:46:25,360 [INFO] WebApp:548 - Chromium requires no authentication
+2026-03-11 20:46:25,361 [INFO] WebApp:491 - Direct internet connection detected
+2026-03-11 20:46:25,473 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:25,473 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-BLE1.pdsc
+2026-03-11 20:46:25,515 [INFO] WebApp:191 - Connection restablished
+2026-03-11 20:46:25,522 [INFO] WebApp:225 - Starting web application
+2026-03-11 20:46:25,522 [INFO] WebApp:593 - Web application path used C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\db\plugins\mcufinder\reactClient1\index.html
+2026-03-11 20:46:26,554 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:26,606 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:26,606 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-BLE2.pdsc
+2026-03-11 20:46:27,319 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:27,319 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-BLEMGR.pdsc
+2026-03-11 20:46:27,537 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:27,849 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:27,849 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [3/15]
+2026-03-11 20:46:28,011 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:28,012 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-DISPLAY.pdsc
+2026-03-11 20:46:28,394 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:28,394 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-DPOWER.pdsc
+2026-03-11 20:46:28,802 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:28,927 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:29,090 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:29,214 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:29,400 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:29,585 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:29,750 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:29,881 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:30,284 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:30,501 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:30,596 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:30,659 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:30,659 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-EEPRMA1.pdsc
+2026-03-11 20:46:30,855 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:30,855 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [4/15]
+2026-03-11 20:46:30,931 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:31,171 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:31,547 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:31,548 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-FREERTOS.pdsc
+2026-03-11 20:46:32,126 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:32,126 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-GNSS1.pdsc
+2026-03-11 20:46:32,927 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:33,054 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:33,309 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:33,492 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:33,577 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:33,711 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:33,856 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:33,856 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [5/15]
+2026-03-11 20:46:33,930 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:33,931 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-ISPU.pdsc
+2026-03-11 20:46:34,251 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:34,251 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-IPS.pdsc
+2026-03-11 20:46:34,650 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:34,651 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-MEMS1.pdsc
+2026-03-11 20:46:36,814 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:36,814 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-NFC4.pdsc
+2026-03-11 20:46:36,857 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:36,857 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [6/15]
+2026-03-11 20:46:37,740 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:37,740 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-NFC6.pdsc
+2026-03-11 20:46:38,050 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:38,050 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-NFC7.pdsc
+2026-03-11 20:46:38,349 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:38,349 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-NFC9.pdsc
+2026-03-11 20:46:38,483 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:38,483 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-NFC10.pdsc
+2026-03-11 20:46:38,625 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:38,625 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-NFC12.pdsc
+2026-03-11 20:46:38,734 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:38,734 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-SFXS2LP1.pdsc
+2026-03-11 20:46:39,000 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:39,000 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-SUBG2.pdsc
+2026-03-11 20:46:39,611 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:39,612 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-SMBUS.pdsc
+2026-03-11 20:46:39,857 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:39,857 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [7/15]
+2026-03-11 20:46:39,885 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:39,932 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:39,932 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-ST60.pdsc
+2026-03-11 20:46:40,054 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:40,054 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-ST67W61.pdsc
+2026-03-11 20:46:40,211 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:40,211 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-STSE01.pdsc
+2026-03-11 20:46:40,514 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:40,515 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-PM33A1.pdsc
+2026-03-11 20:46:40,878 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:40,879 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-TCPP.pdsc
+2026-03-11 20:46:41,256 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:41,257 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-TOF1.pdsc
+2026-03-11 20:46:42,333 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:42,422 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:42,422 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-TOUCHGFX.pdsc
+2026-03-11 20:46:42,859 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:42,859 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [8/15]
+2026-03-11 20:46:43,995 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:43,995 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-ALGOBUILD.pdsc
+2026-03-11 20:46:44,433 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:44,433 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-H7.pdsc
+2026-03-11 20:46:45,147 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:45,147 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-H7RS.pdsc
+2026-03-11 20:46:45,402 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:45,403 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-F4.pdsc
+2026-03-11 20:46:45,584 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:45,584 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-F7.pdsc
+2026-03-11 20:46:45,755 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:45,755 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-L4.pdsc
+2026-03-11 20:46:45,861 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:45,861 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [9/15]
+2026-03-11 20:46:47,382 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:47,382 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-L5.pdsc
+2026-03-11 20:46:47,571 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:47,572 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-G0.pdsc
+2026-03-11 20:46:47,791 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:47,791 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-G4.pdsc
+2026-03-11 20:46:47,976 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:47,977 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-WB.pdsc
+2026-03-11 20:46:48,109 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:48,109 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-AZRTOS-WL.pdsc
+2026-03-11 20:46:48,236 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:48,236 [INFO] ServerAccessManage:509 - Download File STMicroelectronics.X-CUBE-WB05N.pdsc
+2026-03-11 20:46:48,735 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:48,736 [INFO] ServerAccessManage:509 - Download File wolfSSL.I-CUBE-wolfSSL.pdsc
+2026-03-11 20:46:48,862 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:48,862 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [10/15]
+2026-03-11 20:46:51,863 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:51,863 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [11/15]
+2026-03-11 20:46:52,162 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:52,321 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:52,483 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:52,590 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:52,590 [INFO] ServerAccessManage:509 - Download File wolfSSL.I-CUBE-wolfMQTT.pdsc
+2026-03-11 20:46:53,305 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:46:53,410 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:53,411 [INFO] ServerAccessManage:509 - Download File wolfSSL.I-CUBE-wolfTPM.pdsc
+2026-03-11 20:46:54,469 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:54,469 [INFO] ServerAccessManage:509 - Download File wolfSSL.I-CUBE-wolfSSH.pdsc
+2026-03-11 20:46:54,864 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:54,864 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [12/15]
+2026-03-11 20:46:57,225 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:57,225 [INFO] ServerAccessManage:509 - Download File RealThread.X-CUBE-RT-Thread_Nano.pdsc
+2026-03-11 20:46:57,865 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:46:57,865 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [13/15]
+2026-03-11 20:46:58,673 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:58,673 [INFO] ServerAccessManage:509 - Download File SEGGER.I-CUBE-embOS.pdsc
+2026-03-11 20:46:58,935 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:58,935 [INFO] ServerAccessManage:509 - Download File emotas.I-CUBE-CANOPEN.pdsc
+2026-03-11 20:46:59,729 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:46:59,729 [INFO] ServerAccessManage:509 - Download File WES.I-CUBE-Cesium.pdsc
+2026-03-11 20:47:00,400 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:47:00,705 [ERROR] ServerAccessManage:1212 - Problem, file not found on Server
+2026-03-11 20:47:00,866 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:47:00,866 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [14/15]
+2026-03-11 20:47:01,376 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:47:01,376 [INFO] ServerAccessManage:509 - Download File ITTIA_DB.I-CUBE-ITTIADB.pdsc
+2026-03-11 20:47:03,867 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-03-11 20:47:03,867 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [15/15]
+2026-03-11 20:47:03,867 [ERROR] IntegrityCheckThread:130 - Cannot retrieve database content from updater: error -1
+2026-03-11 20:47:03,867 [INFO] ThirdParty:978 - Integrity check success = false
+2026-03-11 20:47:03,868 [INFO] IntegrityCheckThread:100 - exiting critical section [integrity check]
+2026-03-11 20:47:03,868 [INFO] IntegrityCheckThread:103 - End integrity checks thread
+2026-03-11 20:47:04,478 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:47:04,478 [INFO] ServerAccessManage:509 - Download File Infineon.AIROC-Wi-Fi-Bluetooth-STM32.pdsc
+2026-03-11 20:47:08,457 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:47:08,457 [INFO] ServerAccessManage:509 - Download File Cesanta.I-CUBE-Mongoose.pdsc
+2026-03-11 20:47:09,498 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:47:09,498 [INFO] ServerAccessManage:509 - Download File EmbeddedOffice.I-CUBE-FS-RTOS.pdsc
+2026-03-11 20:47:10,049 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:47:10,049 [INFO] ServerAccessManage:509 - Download File quantropi.X-CUBE-qispace-sdk-base.pdsc
+2026-03-11 20:47:10,598 [INFO] ServerAccessManage:452 - Complete download http(s) 200
+2026-03-11 20:47:10,599 [INFO] ServerAccessManage:509 - Download File Avnet-IOTCONNECT.X-CUBE-iotc-st67-sdk.pdsc
+2026-03-11 20:47:10,693 [WARN] CheckServerUpdateThread:151 - Open CheckUpdateFile Fail
+2026-03-11 20:47:10,706 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-ASTRA1.2.0.2
+2026-03-11 20:47:10,713 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2026-03-11 20:47:10,721 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STBOX1.2.1.0
+2026-03-11 20:47:10,729 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-FLIGHT1.5.1.0
+2026-03-11 20:47:10,734 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENV1.5.1.0
+2026-03-11 20:47:10,738 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENVWB1.1.5.0
+2026-03-11 20:47:10,743 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-SMARTAG2.1.2.0
+2026-03-11 20:47:10,751 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STAIOTCFT.1.0.0
+2026-03-11 20:47:10,756 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.2.0
+2026-03-11 20:47:10,761 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALS.1.0.2
+2026-03-11 20:47:10,769 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE1.7.1.0
+2026-03-11 20:47:10,773 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE2.3.3.0
+2026-03-11 20:47:10,782 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLEMGR.4.1.0
+2026-03-11 20:47:10,799 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DISPLAY.3.0.0
+2026-03-11 20:47:10,809 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DPower.1.3.0
+2026-03-11 20:47:10,812 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2026-03-11 20:47:10,816 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-EEPRMA1.5.2.0
+2026-03-11 20:47:10,824 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-FREERTOS.1.5.0
+2026-03-11 20:47:10,830 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.1.0
+2026-03-11 20:47:10,837 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ISPU.2.1.0
+2026-03-11 20:47:10,846 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-IPS.3.2.0
+2026-03-11 20:47:10,890 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.12.0.0
+2026-03-11 20:47:10,954 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC4.3.0.0
+2026-03-11 20:47:10,960 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.2.0
+2026-03-11 20:47:10,967 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC7.2.0.0
+2026-03-11 20:47:10,971 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.0.0
+2026-03-11 20:47:10,977 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.0.0
+2026-03-11 20:47:10,983 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC12.1.0.0
+2026-03-11 20:47:10,990 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2026-03-11 20:47:10,996 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2026-03-11 20:47:11,002 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SMBUS.2.1.0
+2026-03-11 20:47:11,006 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST60.1.1.0
+2026-03-11 20:47:11,026 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST67W61.1.2.0
+2026-03-11 20:47:11,030 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-STSE01.2.0.0
+2026-03-11 20:47:11,035 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-PM33A1.1.0.0
+2026-03-11 20:47:11,040 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TCPP.4.2.0
+2026-03-11 20:47:11,049 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOF1.3.4.3
+2026-03-11 20:47:11,061 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.26.1
+2026-03-11 20:47:11,064 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2026-03-11 20:47:11,076 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.5.0
+2026-03-11 20:47:11,091 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.2.0
+2026-03-11 20:47:11,103 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2026-03-11 20:47:11,113 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2026-03-11 20:47:11,122 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-03-11 20:47:11,123 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2026-03-11 20:47:11,124 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-03-11 20:47:11,124 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-03-11 20:47:11,124 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-03-11 20:47:11,132 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2026-03-11 20:47:11,141 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2026-03-11 20:47:11,151 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2026-03-11 20:47:11,159 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-03-11 20:47:11,159 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-03-11 20:47:11,161 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2026-03-11 20:47:11,161 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-03-11 20:47:11,161 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-03-11 20:47:11,161 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-03-11 20:47:11,161 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-03-11 20:47:11,161 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-03-11 20:47:11,169 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-03-11 20:47:11,169 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-03-11 20:47:11,171 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-03-11 20:47:11,172 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-03-11 20:47:11,174 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-03-11 20:47:11,175 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2026-03-11 20:47:11,179 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.0.0
+2026-03-11 20:47:11,185 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.8.4
+2026-03-11 20:47:11,190 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfMQTT.1.19.2
+2026-03-11 20:47:11,194 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfTPM.3.8.0
+2026-03-11 20:47:11,198 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSH.1.4.20
+2026-03-11 20:47:11,203 [WARN] PackLoader:240 - Cannot read IP mode file for RealThread.X-CUBE-RT-Thread_Nano.4.1.1
+2026-03-11 20:47:11,223 [WARN] PackLoader:240 - Cannot read IP mode file for SEGGER.I-CUBE-embOS.1.3.1
+2026-03-11 20:47:11,246 [WARN] PackLoader:240 - Cannot read IP mode file for emotas.I-CUBE-CANOPEN.1.3.0
+2026-03-11 20:47:11,252 [WARN] PackLoader:240 - Cannot read IP mode file for WES.I-CUBE-Cesium.1.4.0
+2026-03-11 20:47:11,257 [WARN] PackLoader:240 - Cannot read IP mode file for ITTIA_DB.I-CUBE-ITTIADB.8.9.0
+2026-03-11 20:47:11,268 [WARN] PackLoader:240 - Cannot read IP mode file for Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.8.0
+2026-03-11 20:47:11,274 [WARN] PackLoader:240 - Cannot read IP mode file for Cesanta.I-CUBE-Mongoose.7.20.0
+2026-03-11 20:47:11,278 [WARN] PackLoader:240 - Cannot read IP mode file for EmbeddedOffice.I-CUBE-FS-RTOS.1.0.1
+2026-03-11 20:47:11,282 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : Cortex-A Device cause : null
+2026-03-11 20:47:11,294 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2026-03-11 20:47:11,294 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2026-03-11 20:47:11,294 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2026-03-11 20:47:11,306 [INFO] PopulateThirdPartyThread:66 - Ending populate Thread
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.5.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-PM33A1 1.0.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC9 1.0.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.2
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.1.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.2
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.1.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 4.1.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.2.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-IPS 3.2.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2026-03-11 20:47:11,309 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.8.4
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.20.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC12 1.0.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :quantropi X-CUBE-qispace-sdk-base 2.1.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 12.0.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-STSE01 2.0.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.1.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :EmbeddedOffice I-CUBE-FS-RTOS 1.0.1
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.4.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.0.0
+2026-03-11 20:47:11,310 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.8.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.20
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 2.0.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.5.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.2.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RealThread X-CUBE-RT-Thread_Nano 4.1.1
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC10 1.0.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.5.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.2
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST60 1.1.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.1.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.26.1
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.2.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STBOX1 2.1.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STAIOTCFT 1.0.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.2.0
+2026-03-11 20:47:11,311 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.1.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.3.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.2.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Avnet-IOTCONNECT X-CUBE-iotc-st67-sdk 1.0.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.3
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.8.0
+2026-03-11 20:47:11,312 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST67W61 1.2.0
+2026-03-11 20:47:11,313 [INFO] LoadServerUpdatesThread:375 - End of LoadServerUpdate Thread
