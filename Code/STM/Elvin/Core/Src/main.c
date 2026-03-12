@@ -85,6 +85,37 @@ void Set_Servo_Angle (TIM_HandleTypeDef *htim, uint32_t channel, uint8_t angle){
 	uint32_t pulse_length = 40 + (angle*(180-40)/180);
 	__HAL_TIM_SET_COMPARE(htim, channel, pulse_length);
 }
+
+void Motor_test(TIM_HandleTypeDef *htim, uint32_t channel,
+                uint8_t angle_1, uint8_t angle_2, uint8_t inkrement)
+{
+    uint8_t angle = 0;
+
+    for(angle = angle_1; angle <= angle_2; angle += inkrement){
+        Set_Servo_Angle(htim, channel, angle);
+        HAL_Delay(100);
+    }
+
+    for(angle = angle_2; angle >= angle_1; angle -= inkrement){
+        Set_Servo_Angle(htim, channel, angle);
+        HAL_Delay(100);
+    }
+}
+
+void Motor_test_inv(TIM_HandleTypeDef *htim, uint32_t channel,
+                uint8_t angle_1, uint8_t angle_2, uint8_t inkrement)
+{
+    uint8_t angle = 0;
+
+    for(angle = angle_2; angle >= angle_1; angle -= inkrement){
+        Set_Servo_Angle(htim, channel, angle);
+        HAL_Delay(100);
+    }
+    for(angle = angle_1; angle <= angle_2; angle += inkrement){
+        Set_Servo_Angle(htim, channel, angle);
+        HAL_Delay(100);
+    }
+}
 /* USER CODE END 0 */
 
 /**
@@ -160,17 +191,19 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
   while (1)
   {
     /* USER CODE END WHILE */
+
     MX_USB_HOST_Process();
+	//Motor 19
+    Motor_test(&htim9,TIM_CHANNEL_1 , 40, 140, 5);
+
+    //Motor 1
+    Motor_test(&htim1, TIM_CHANNEL_1, 80, 100, 5);
+
+    //Motor 2
+    Motor_test_inv(&htim1, TIM_CHANNEL_2, 100, 120, 5);
 
     /* USER CODE BEGIN 3 */
-	for(uint8_t angle=40; angle<=140; angle+=5){
-		Set_Servo_Angle(&htim9, TIM_CHANNEL_1, angle);
-		HAL_Delay(100);
-    }
-	for(uint8_t angle=140; angle>=40; angle-=5){
-		Set_Servo_Angle(&htim9, TIM_CHANNEL_1, angle);
-		HAL_Delay(100);
-    }
+
   }
   /* USER CODE END 3 */
 }

@@ -243,3 +243,140 @@ Finished building: default.size.stdout
  
 Finished building: Elvin.list
  
+20:45:12 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'Motor_test':
+../Core/Src/main.c:90:47: error: 'angle' undeclared (first use in this function); did you mean 'angle_1'?
+   90 |         for(uint8_t angle_1=40; angle_2<=140; angle+=inkrement){
+      |                                               ^~~~~
+      |                                               angle_1
+../Core/Src/main.c:90:47: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:90:21: warning: unused variable 'angle_1' [-Wunused-variable]
+   90 |         for(uint8_t angle_1=40; angle_2<=140; angle+=inkrement){
+      |                     ^~~~~~~
+../Core/Src/main.c:94:21: warning: unused variable 'angle_2' [-Wunused-variable]
+   94 |         for(uint8_t angle_2=140; angle_1>=40; angle-=inkrement){
+      |                     ^~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j14 all" terminated with exit code 2. Build might be incomplete.
+20:45:30 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'Motor_test':
+../Core/Src/main.c:90:47: error: 'angle' undeclared (first use in this function); did you mean 'angle_1'?
+   90 |         for(uint8_t angle_1=40; angle_2<=140; angle+=inkrement){
+      |                                               ^~~~~
+      |                                               angle_1
+../Core/Src/main.c:90:47: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:90:21: warning: unused variable 'angle_1' [-Wunused-variable]
+   90 |         for(uint8_t angle_1=40; angle_2<=140; angle+=inkrement){
+      |                     ^~~~~~~
+../Core/Src/main.c:94:21: warning: unused variable 'angle_2' [-Wunused-variable]
+   94 |         for(uint8_t angle_2=140; angle_1>=40; angle-=inkrement){
+      |                     ^~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j14 all" terminated with exit code 2. Build might be incomplete.
+20:46:09 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'Motor_test':
+../Core/Src/main.c:90:47: error: 'angle' undeclared (first use in this function); did you mean 'angle_1'?
+   90 |         for(uint8_t angle_1=40; angle_2<=140; angle+=inkrement){
+      |                                               ^~~~~
+      |                                               angle_1
+../Core/Src/main.c:90:47: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:90:21: warning: unused variable 'angle_1' [-Wunused-variable]
+   90 |         for(uint8_t angle_1=40; angle_2<=140; angle+=inkrement){
+      |                     ^~~~~~~
+../Core/Src/main.c:94:21: warning: unused variable 'angle_2' [-Wunused-variable]
+   94 |         for(uint8_t angle_2=140; angle_1>=40; angle-=inkrement){
+      |                     ^~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j14 all" terminated with exit code 2. Build might be incomplete.
+20:57:22 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  42612	    124	   4628	  47364	   b904	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+21:01:34 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  42612	    124	   4628	  47364	   b904	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+21:02:20 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  42612	    124	   4628	  47364	   b904	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+21:06:28 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:105:6: error: redefinition of 'Motor_test'
+  105 | void Motor_test(TIM_HandleTypeDef *htim, uint32_t channel,
+      |      ^~~~~~~~~~
+../Core/Src/main.c:89:6: note: previous definition of 'Motor_test' with type 'void(TIM_HandleTypeDef *, uint32_t,  uint8_t,  uint8_t,  uint8_t)' {aka 'void(TIM_HandleTypeDef *, long unsigned int,  unsigned char,  unsigned char,  unsigned char)'}
+   89 | void Motor_test(TIM_HandleTypeDef *htim, uint32_t channel,
+      |      ^~~~~~~~~~
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:200:5: warning: implicit declaration of function 'Motor_test_inv'; did you mean 'Motor_test'? [-Wimplicit-function-declaration]
+  200 |     Motor_test_inv(&htim1, TIM_CHANNEL_2, 80, 100, 5);
+      |     ^~~~~~~~~~~~~~
+      |     Motor_test
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j14 all" terminated with exit code 2. Build might be incomplete.
+21:07:17 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  42732	    124	   4628	  47484	   b97c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+21:09:21 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  42732	    124	   4628	  47484	   b97c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
