@@ -782,11 +782,11 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
  800077a:	f7ff ff2f 	bl	80005dc <Motor_test_inv>
 
     //Motor 5
-    Motor_test(&htim2, TIM_CHANNEL_1, 80, 100, 5);
+    Motor_test(&htim2, TIM_CHANNEL_1, 100, 120, 5);
  800077e:	2305      	movs	r3, #5
  8000780:	9300      	str	r3, [sp, #0]
- 8000782:	2364      	movs	r3, #100	@ 0x64
- 8000784:	2250      	movs	r2, #80	@ 0x50
+ 8000782:	2378      	movs	r3, #120	@ 0x78
+ 8000784:	2264      	movs	r2, #100	@ 0x64
  8000786:	2100      	movs	r1, #0
  8000788:	4807      	ldr	r0, [pc, #28]	@ (80007a8 <main+0x154>)
  800078a:	f7ff feeb 	bl	8000564 <Motor_test>
