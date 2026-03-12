@@ -202,6 +202,19 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
     //Motor 2
     Motor_test_inv(&htim1, TIM_CHANNEL_2, 100, 120, 5);
 
+    //Motor 3
+    Motor_test(&htim1, TIM_CHANNEL_3, 80, 100, 5);
+
+    //Motor 4
+    Motor_test_inv(&htim1, TIM_CHANNEL_4, 80, 100, 5);
+
+    //Motor 5
+    Motor_test(&htim2, TIM_CHANNEL_1, 80, 100, 5);
+
+    //Motor 6
+    Motor_test_inv(&htim2, TIM_CHANNEL_2, 80, 100, 5);
+
+
     /* USER CODE BEGIN 3 */
 
   }
