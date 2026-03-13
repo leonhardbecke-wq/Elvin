@@ -116,6 +116,30 @@ void Motor_test_inv(TIM_HandleTypeDef *htim, uint32_t channel,
         HAL_Delay(100);
     }
 }
+
+
+void move(TIM_HandleTypeDef *htim, uint32_t channel,
+          uint8_t angle_1, uint8_t angle_2, uint8_t inkrement)
+{
+    uint8_t angle;
+
+    if(angle_1 <= angle_2)
+    {
+        for(angle = angle_1; angle <= angle_2; angle += inkrement)
+        {
+            Set_Servo_Angle(htim, channel, angle);
+            HAL_Delay(100);
+        }
+    }
+    else
+    {
+        for(angle = angle_1; angle >= angle_2; angle -= inkrement)
+        {
+            Set_Servo_Angle(htim, channel, angle);
+            HAL_Delay(100);
+        }
+    }
+}
 /* USER CODE END 0 */
 
 /**
@@ -195,6 +219,7 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
     MX_USB_HOST_Process();
 	//Motor 19
     Motor_test(&htim9,TIM_CHANNEL_1 , 40, 140, 5);
+    move(&htim9, TIM_CHANNEL_1, 40, 90, 5);
 
     //Motor 1
     Motor_test(&htim1, TIM_CHANNEL_1, 80, 100, 5);
@@ -214,10 +239,22 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
     //Motor 6
     Motor_test_inv(&htim2, TIM_CHANNEL_2, 80, 100, 5);
 
+    /* Stand
+    //Motor 7
+    Motor_test(&htim2, TIM_CHANNEL_3, 85, 92, 2);
 
-    /* USER CODE BEGIN 3 */
+    //Motor 8
+    Motor_test_inv(&htim2, TIM_CHANNEL_4, 88, 95, 2);
 
-  }
+    //Motor 9
+    Motor_test(&htim3, TIM_CHANNEL_1, 85, 92, 2);
+
+    //Motor 10
+    Motor_test_inv(&htim3, TIM_CHANNEL_2, 88, 95, 2);
+    */
+
+
+    move(&htim9, TIM_CHANNEL_1, 90, 40, 5);  }
   /* USER CODE END 3 */
 }
 
