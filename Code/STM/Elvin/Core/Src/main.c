@@ -122,7 +122,6 @@ void Motor_test_inv(TIM_HandleTypeDef *htim, uint32_t channel,
     }
 }
 
-
 void move(TIM_HandleTypeDef *htim, uint32_t channel,
           uint8_t angle_1, uint8_t angle_2, uint8_t inkrement)
 // Führt eine EINWEG-Bewegung aus (keine Rückkehr):
@@ -148,6 +147,149 @@ void move(TIM_HandleTypeDef *htim, uint32_t channel,
             HAL_Delay(100);
         }
     }
+}
+
+void motortest_all (uint8_t motornumber){
+	switch (motornumber){
+		case 0: //all Motors
+
+			move(&htim9, TIM_CHANNEL_1, 90, 40, 5);
+			Motor_test(&htim9,TIM_CHANNEL_1 , 40, 140, 5);
+			move(&htim9, TIM_CHANNEL_1, 40, 90, 5);
+
+			//Motor 1
+			Motor_test(&htim1, TIM_CHANNEL_1, 80, 100, 5);
+
+			//Motor 2
+			Motor_test_inv(&htim1, TIM_CHANNEL_2, 100, 120, 5);
+
+			//Motor 3
+			Motor_test(&htim1, TIM_CHANNEL_3, 80, 100, 5);
+
+			//Motor 4
+			Motor_test_inv(&htim1, TIM_CHANNEL_4, 80, 100, 5);
+
+			//Motor 5
+			Motor_test(&htim2, TIM_CHANNEL_1, 100, 120, 5);
+
+			//Motor 6
+			Motor_test_inv(&htim2, TIM_CHANNEL_2, 80, 100, 5);
+
+			/* Stand
+			//Motor 7
+			Motor_test(&htim2, TIM_CHANNEL_3, 85, 92, 2);
+
+			//Motor 8
+			Motor_test_inv(&htim2, TIM_CHANNEL_4, 88, 95, 2);
+
+			//Motor 9
+			Motor_test(&htim3, TIM_CHANNEL_1, 85, 92, 2);
+
+			//Motor 10
+			Motor_test_inv(&htim3, TIM_CHANNEL_2, 88, 95, 2);
+			 */
+
+			//Motor 11
+			Motor_test(&htim3, TIM_CHANNEL_3, 40, 60, 5);
+
+			//Motor 12
+			Motor_test(&htim3, TIM_CHANNEL_4, 40, 60, 5);
+
+			//Motor 13
+			Motor_test(&htim4, TIM_CHANNEL_2, 30, 40, 5);
+
+			//Motor 14
+			Motor_test(&htim4, TIM_CHANNEL_3, 170, 180, 5);
+
+			//Motor 15
+			Motor_test(&htim5, TIM_CHANNEL_4, 40, 60, 5);
+
+			//Motor 16
+			Motor_test(&htim8, TIM_CHANNEL_1, 160, 180, 5);
+
+			//Motor 17
+			Motor_test(&htim8, TIM_CHANNEL_3, 90, 110, 5);
+
+			//Motor 18
+			Motor_test_inv(&htim8, TIM_CHANNEL_4, 90, 110, 5);
+			break;
+		case 1:
+			//Motor 1
+			Motor_test(&htim1, TIM_CHANNEL_1, 80, 100, 5);
+			break;
+		case 2:
+			//Motor 2
+			Motor_test_inv(&htim1, TIM_CHANNEL_2, 100, 120, 5);
+			break;
+		case 3:
+			//Motor 3
+			Motor_test(&htim1, TIM_CHANNEL_3, 80, 100, 5);
+			break;
+		case 4:
+			//Motor 4
+			Motor_test_inv(&htim1, TIM_CHANNEL_4, 80, 100, 5);
+			break;
+		case 5:
+			//Motor 5
+			Motor_test(&htim2, TIM_CHANNEL_1, 100, 120, 5);
+			break;
+		case 6:
+			//Motor 6
+			Motor_test_inv(&htim2, TIM_CHANNEL_2, 80, 100, 5);
+			break;
+		case 7:
+			//Motor 7
+			Motor_test(&htim2, TIM_CHANNEL_3, 85, 92, 2);
+			break;
+		case 8:
+			//Motor 8
+			Motor_test_inv(&htim2, TIM_CHANNEL_4, 88, 95, 2);
+			break;
+		case 9:
+			//Motor 9
+			Motor_test(&htim3, TIM_CHANNEL_1, 85, 92, 2);
+			break;
+		case 10:
+			//Motor 10
+			Motor_test_inv(&htim3, TIM_CHANNEL_2, 88, 95, 2);
+			break;
+		case 11:
+			//Motor 11
+			Motor_test(&htim3, TIM_CHANNEL_3, 40, 60, 5);
+			break;
+		case 12:
+			//Motor 12
+			Motor_test(&htim3, TIM_CHANNEL_4, 40, 60, 5);
+			break;
+		case 13:
+			//Motor 13
+			Motor_test(&htim4, TIM_CHANNEL_2, 30, 40, 5);
+			break;
+		case 14:
+			//Motor 14
+			Motor_test(&htim4, TIM_CHANNEL_3, 170, 180, 5);
+			break;
+		case 15:
+			//Motor 15
+			Motor_test(&htim5, TIM_CHANNEL_4, 40, 60, 5);
+			break;
+		case 16:
+			//Motor 16
+			Motor_test(&htim8, TIM_CHANNEL_1, 160, 180, 5);
+			break;
+		case 17:
+			//Motor 17
+			Motor_test(&htim8, TIM_CHANNEL_3, 90, 110, 5);
+			break;
+		case 18:
+			//Motor 18
+			Motor_test_inv(&htim8, TIM_CHANNEL_4, 90, 110, 5);
+			break;
+		case 19:
+			//Motor 19
+			Motor_test(&htim9,TIM_CHANNEL_1 , 40, 140, 5);
+			break;
+	}
 }
 /* USER CODE END 0 */
 
@@ -223,71 +365,7 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    /* USER CODE END WHILE */
-
-    MX_USB_HOST_Process();
-	//Motor 19
-    move(&htim9, TIM_CHANNEL_1, 90, 40, 5);
-    Motor_test(&htim9,TIM_CHANNEL_1 , 40, 140, 5);
-    move(&htim9, TIM_CHANNEL_1, 40, 90, 5);
-
-    //Motor 1
-    Motor_test(&htim1, TIM_CHANNEL_1, 80, 100, 5);
-
-    //Motor 2
-    Motor_test_inv(&htim1, TIM_CHANNEL_2, 100, 120, 5);
-
-    //Motor 3
-    Motor_test(&htim1, TIM_CHANNEL_3, 80, 100, 5);
-
-    //Motor 4
-    Motor_test_inv(&htim1, TIM_CHANNEL_4, 80, 100, 5);
-
-    //Motor 5
-    Motor_test(&htim2, TIM_CHANNEL_1, 100, 120, 5);
-
-    //Motor 6
-    Motor_test_inv(&htim2, TIM_CHANNEL_2, 80, 100, 5);
-
-    /* Stand
-    //Motor 7
-    Motor_test(&htim2, TIM_CHANNEL_3, 85, 92, 2);
-
-    //Motor 8
-    Motor_test_inv(&htim2, TIM_CHANNEL_4, 88, 95, 2);
-
-    //Motor 9
-    Motor_test(&htim3, TIM_CHANNEL_1, 85, 92, 2);
-
-    //Motor 10
-    Motor_test_inv(&htim3, TIM_CHANNEL_2, 88, 95, 2);
-     */
-
-    //Motor 11
-    Motor_test(&htim3, TIM_CHANNEL_3, 40, 60, 5);
-
-    //Motor 12
-    Motor_test(&htim3, TIM_CHANNEL_4, 40, 60, 5);
-
-    //Motor 13
-    Motor_test(&htim4, TIM_CHANNEL_2, 30, 40, 5);
-
-    //Motor 14
-    Motor_test(&htim4, TIM_CHANNEL_3, 170, 180, 5);
-
-    //Motor 15
-    Motor_test(&htim5, TIM_CHANNEL_4, 40, 60, 5);
-
-    //Motor 16
-    Motor_test(&htim8, TIM_CHANNEL_1, 160, 180, 5);
-
-    //Motor 17
-    Motor_test(&htim8, TIM_CHANNEL_3, 90, 110, 5);
-
-    //Motor 18
-    Motor_test_inv(&htim8, TIM_CHANNEL_4, 90, 110, 5);
-
-
+    motortest_all(0);
   }
   /* USER CODE END 3 */
 }
