@@ -88,6 +88,8 @@ void Set_Servo_Angle (TIM_HandleTypeDef *htim, uint32_t channel, uint8_t angle){
 
 void Motor_test(TIM_HandleTypeDef *htim, uint32_t channel,
                 uint8_t angle_1, uint8_t angle_2, uint8_t inkrement)
+// Führt eine Hin- und Herbewegung aus:
+// Erst von angle_1 → angle_2, dann zurück von angle_2 → angle_1
 {
     uint8_t angle = 0;
 
@@ -104,6 +106,9 @@ void Motor_test(TIM_HandleTypeDef *htim, uint32_t channel,
 
 void Motor_test_inv(TIM_HandleTypeDef *htim, uint32_t channel,
                 uint8_t angle_1, uint8_t angle_2, uint8_t inkrement)
+// Führt ebenfalls eine Hin- und Herbewegung aus,
+// aber beginnt in der entgegengesetzten Richtung:
+// Erst von angle_2 → angle_1, dann zurück von angle_1 → angle_2
 {
     uint8_t angle = 0;
 
@@ -120,6 +125,10 @@ void Motor_test_inv(TIM_HandleTypeDef *htim, uint32_t channel,
 
 void move(TIM_HandleTypeDef *htim, uint32_t channel,
           uint8_t angle_1, uint8_t angle_2, uint8_t inkrement)
+// Führt eine EINWEG-Bewegung aus (keine Rückkehr):
+// Die Richtung wird automatisch bestimmt:
+// - Wenn angle_1 < angle_2 → aufsteigend
+// - Wenn angle_1 > angle_2 → absteigend
 {
     uint8_t angle;
 
@@ -218,6 +227,7 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
 
     MX_USB_HOST_Process();
 	//Motor 19
+    move(&htim9, TIM_CHANNEL_1, 90, 40, 5);
     Motor_test(&htim9,TIM_CHANNEL_1 , 40, 140, 5);
     move(&htim9, TIM_CHANNEL_1, 40, 90, 5);
 
@@ -251,10 +261,34 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
 
     //Motor 10
     Motor_test_inv(&htim3, TIM_CHANNEL_2, 88, 95, 2);
-    */
+     */
+
+    //Motor 11
+    Motor_test(&htim3, TIM_CHANNEL_3, 40, 60, 5);
+
+    //Motor 12
+    Motor_test(&htim3, TIM_CHANNEL_4, 40, 60, 5);
+
+    //Motor 13
+    Motor_test(&htim4, TIM_CHANNEL_2, 30, 40, 5);
+
+    //Motor 14
+    Motor_test(&htim4, TIM_CHANNEL_3, 170, 180, 5);
+
+    //Motor 15
+    Motor_test(&htim5, TIM_CHANNEL_4, 40, 60, 5);
+
+    //Motor 16
+    Motor_test(&htim8, TIM_CHANNEL_1, 160, 180, 5);
+
+    //Motor 17
+    Motor_test(&htim8, TIM_CHANNEL_3, 90, 110, 5);
+
+    //Motor 18
+    Motor_test_inv(&htim8, TIM_CHANNEL_4, 90, 110, 5);
 
 
-    move(&htim9, TIM_CHANNEL_1, 90, 40, 5);  }
+  }
   /* USER CODE END 3 */
 }
 
