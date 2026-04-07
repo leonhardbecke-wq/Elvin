@@ -156,7 +156,9 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    motortest_all(0);
+    //motortest_all(0);
+
+
   }
   /* USER CODE END 3 */
 }

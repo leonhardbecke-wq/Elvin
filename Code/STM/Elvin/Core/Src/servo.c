@@ -226,5 +226,7 @@ void motortest_all (uint8_t motornumber){
 	}
 }
 
+void init_pos(void){
 
+}
 
