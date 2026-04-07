@@ -2240,3 +2240,22 @@ java.io.FileNotFoundException: C:\Projects\Elvin\Code\STM\Elvin\Debug\Elvin.elf 
 	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1054)
 	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1257)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SESSION 2026-04-07 12:31:12.693 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=de_DE
+Framework arguments:  C:\Projects\Elvin\Code\STM\Elvin\.project
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\Projects\Elvin\Code\STM\Elvin\.project
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-04-07 12:31:20.183
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-07 12:31:20.184
+!MESSAGE Log4j2 initialized with config file C:\Projects\Elvin\Code\STM\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-07 12:31:26.063
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-07 12:31:30.591
+!MESSAGE Indexed 'Elvin' (37 sources, 140 headers) in 3.68 sec: 16,059 declarations; 92,054 references; 1 unresolved inclusions; 92 syntax errors; 240 unresolved names (0.22%)

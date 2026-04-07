@@ -14,6 +14,41 @@ extern TIM_HandleTypeDef htim5;
 extern TIM_HandleTypeDef htim8;
 extern TIM_HandleTypeDef htim9;
 
+typedef struct
+{
+    TIM_HandleTypeDef *htim;
+    uint32_t channel;
+} ServoMap_t;
+
+ServoMap_t servo_map[19] =
+{
+    {&htim1, TIM_CHANNEL_1}, // Motor 1
+    {&htim1, TIM_CHANNEL_2}, // Motor 2
+    {&htim1, TIM_CHANNEL_3}, // Motor 3
+    {&htim1, TIM_CHANNEL_4}, // Motor 4
+
+    {&htim2, TIM_CHANNEL_1}, // Motor 5
+    {&htim2, TIM_CHANNEL_2}, // Motor 6
+    {&htim2, TIM_CHANNEL_3}, // Motor 7
+    {&htim2, TIM_CHANNEL_4}, // Motor 8
+
+    {&htim3, TIM_CHANNEL_1}, // Motor 9
+    {&htim3, TIM_CHANNEL_2}, // Motor 10
+    {&htim3, TIM_CHANNEL_3}, // Motor 11
+    {&htim3, TIM_CHANNEL_4}, // Motor 12
+
+    {&htim4, TIM_CHANNEL_2}, // Motor 13
+    {&htim4, TIM_CHANNEL_3}, // Motor 14
+
+    {&htim5, TIM_CHANNEL_4}, // Motor 15
+
+    {&htim8, TIM_CHANNEL_1}, // Motor 16
+    {&htim8, TIM_CHANNEL_3}, // Motor 17
+    {&htim8, TIM_CHANNEL_4}, // Motor 18
+
+    {&htim9, TIM_CHANNEL_1}  // Motor 19
+};
+
 void Set_Servo_Angle (TIM_HandleTypeDef *htim, uint32_t channel, uint8_t angle){
 	//Map angle (0-180) to pulse width (40-180 counts)
 	uint32_t pulse_length = 40 + (angle*(180-40)/180);
@@ -227,6 +262,61 @@ void motortest_all (uint8_t motornumber){
 }
 
 void init_pos(void){
-
+    // Motor 19
+	set_pos(19,90);
+    // Motor 1
+	set_pos(19,90);
+    // Motor 2
+	set_pos(19,110);
+    // Motor 3
+	set_pos(19,90);
+    // Motor 4
+	set_pos(19,90);
+    // Motor 5
+	set_pos(19,110);
+    // Motor 6
+	set_pos(19,90);
+    // Motor 7
+	set_pos(19,90);
+    // Motor 8
+	set_pos(19,90);
+    // Motor 9
+	set_pos(19,90);
+    // Motor 10
+	set_pos(19,90);
+    // Motor 11
+	set_pos(19,50);
+    // Motor 12
+	set_pos(19,50);
+    // Motor 13
+	set_pos(19,35);
+    // Motor 14
+	set_pos(19,180);
+    // Motor 15
+	set_pos(19,50);
+    // Motor 16
+	set_pos(19,180);
+    // Motor 17
+	set_pos(19,110);
+    // Motor 18
+	set_pos(19,100);
 }
+
+void set_pos(uint8_t motor_id, uint8_t angle)
+	{
+	    if (motor_id < 1 || motor_id > 19)
+	        return;
+
+	    if (angle > 180)
+	        angle = 180;
+
+	    uint32_t pulse_length = 40 + (angle * (180 - 40) / 180);
+
+	    __HAL_TIM_SET_COMPARE(
+	        servo_map[motor_id - 1].htim,
+	        servo_map[motor_id - 1].channel,
+	        pulse_length
+	    );
+        HAL_Delay(200);
+	}
 
