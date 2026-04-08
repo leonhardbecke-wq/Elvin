@@ -14,4 +14,8 @@ void Motor_test_inv(TIM_HandleTypeDef *htim, uint32_t channel,
 
 void motortest_all(uint8_t motornumber);
 
+void set_pos(uint8_t motor_id, uint8_t angle);
+
+void init_pos(void);
+
 #endif

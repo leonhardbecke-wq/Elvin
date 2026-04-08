@@ -1284,3 +1284,792 @@ Finished building: default.size.stdout
  
 Finished building: Elvin.list
  
+17:56:29 **** Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38132	    276	   4628	  43036	   a81c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+17:57:24 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38140	    276	   4628	  43044	   a824	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+17:58:57 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38140	    276	   4628	  43044	   a824	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+17:59:25 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38140	    276	   4628	  43044	   a824	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:00:16 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38148	    276	   4628	  43052	   a82c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:01:00 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38148	    276	   4628	  43052	   a82c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:01:18 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38148	    276	   4628	  43052	   a82c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:01:37 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38148	    276	   4628	  43052	   a82c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:01:58 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38148	    276	   4628	  43052	   a82c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:06:23 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38156	    276	   4628	  43060	   a834	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:07:22 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38156	    276	   4628	  43060	   a834	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:07:53 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38156	    276	   4628	  43060	   a834	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:08:19 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38156	    276	   4628	  43060	   a834	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:08:43 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38156	    276	   4628	  43060	   a834	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:09:07 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38156	    276	   4628	  43060	   a834	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:10:28 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38164	    276	   4628	  43068	   a83c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:10:47 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38164	    276	   4628	  43068	   a83c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:15:05 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38172	    276	   4628	  43076	   a844	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:16:23 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38172	    276	   4628	  43076	   a844	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:16:44 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38172	    276	   4628	  43076	   a844	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:17:40 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38180	    276	   4628	  43084	   a84c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:18:00 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38180	    276	   4628	  43084	   a84c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:18:18 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38180	    276	   4628	  43084	   a84c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:19:37 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38180	    276	   4628	  43084	   a84c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:20:06 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38180	    276	   4628	  43084	   a84c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:20:28 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38180	    276	   4628	  43084	   a84c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:21:09 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38180	    276	   4628	  43084	   a84c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:21:26 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38180	    276	   4628	  43084	   a84c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:22:57 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38180	    276	   4628	  43084	   a84c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:24:25 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38188	    276	   4628	  43092	   a854	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:25:49 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38196	    276	   4628	  43100	   a85c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:31:34 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38188	    276	   4628	  43092	   a854	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:32:51 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38188	    276	   4628	  43092	   a854	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:33:34 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38188	    276	   4628	  43092	   a854	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:35:36 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38196	    276	   4628	  43100	   a85c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:36:33 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38196	    276	   4628	  43100	   a85c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:36:55 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38196	    276	   4628	  43100	   a85c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:39:51 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38204	    276	   4628	  43108	   a864	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:40:24 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38204	    276	   4628	  43108	   a864	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:41:41 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38212	    276	   4628	  43116	   a86c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:42:58 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38212	    276	   4628	  43116	   a86c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:43:30 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38212	    276	   4628	  43116	   a86c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:47:03 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38220	    276	   4628	  43124	   a874	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:47:42 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38220	    276	   4628	  43124	   a874	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:48:01 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38220	    276	   4628	  43124	   a874	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:48:49 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38228	    276	   4628	  43132	   a87c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:49:42 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38228	    276	   4628	  43132	   a87c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:50:13 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38228	    276	   4628	  43132	   a87c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:50:49 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38228	    276	   4628	  43132	   a87c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:51:59 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+../Core/Src/servo.c: In function 'init_pos':
+../Core/Src/servo.c:303:10: error: expected expression before '/' token
+  303 |         */
+      |          ^
+make: *** [Core/Src/subdir.mk:37: Core/Src/servo.o] Error 1
+"make -j14 all" terminated with exit code 2. Build might be incomplete.
+18:52:08 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+../Core/Src/servo.c: In function 'init_pos':
+../Core/Src/servo.c:303:10: error: expected expression before '/' token
+  303 |         */
+      |          ^
+make: *** [Core/Src/subdir.mk:37: Core/Src/servo.o] Error 1
+"make -j14 all" terminated with exit code 2. Build might be incomplete.
+18:52:18 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38244	    276	   4628	  43148	   a88c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:52:46 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38236	    276	   4628	  43140	   a884	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:53:16 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38236	    276	   4628	  43140	   a884	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:53:40 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38236	    276	   4628	  43140	   a884	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:55:25 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38244	    276	   4628	  43148	   a88c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
+18:56:12 **** Incremental Build of configuration Debug for project Elvin ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/servo.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../USB_HOST/App -I../USB_HOST/Target -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/servo.d" -MT"Core/Src/servo.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/servo.o"
+arm-none-eabi-gcc -o "Elvin.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Projects\Elvin\Code\STM\Elvin\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Elvin.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Elvin.elf
+ 
+arm-none-eabi-size  Elvin.elf 
+arm-none-eabi-objdump -h -S Elvin.elf  > "Elvin.list"
+   text	   data	    bss	    dec	    hex	filename
+  38244	    276	   4628	  43148	   a88c	Elvin.elf
+Finished building: default.size.stdout
+ 
+Finished building: Elvin.list
+ 
