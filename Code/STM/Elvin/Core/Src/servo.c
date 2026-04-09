@@ -122,9 +122,9 @@ void motortest_all (uint8_t motornumber){
 	switch (motornumber){
 		case 0: //all Motors
 
-			move(&htim9, TIM_CHANNEL_1, 90, 40, 5);
+			move(&htim9, TIM_CHANNEL_1, 96, 40, 5);
 			Motor_test(&htim9,TIM_CHANNEL_1 , 40, 140, 5);
-			move(&htim9, TIM_CHANNEL_1, 40, 90, 5);
+			move(&htim9, TIM_CHANNEL_1, 40, 96, 5);
 
 			//Motor 1
 			Motor_test(&htim1, TIM_CHANNEL_1, 80, 100, 5);
@@ -263,7 +263,7 @@ void motortest_all (uint8_t motornumber){
 
 void init_pos(void){
     // Motor 19
-	set_pos(19,90);
+	set_pos(19,96);
     // Motor 1
 	set_pos(1,170);
     // Motor 2
@@ -277,17 +277,17 @@ void init_pos(void){
     // Motor 6
 	set_pos(6,40);
     // Motor 7
-	//set_pos(7,90);
+	set_pos(7,90);
     // Motor 8
-	//set_pos(8,90);
+	set_pos(8,90);
     // Motor 9
 	//set_pos(9,90);
     // Motor 10
 	//set_pos(10,90);
     // Motor 11
-	set_pos(11,40);
+	//set_pos(11,40);
     // Motor 12
-	set_pos(12,40);
+	//set_pos(12,40);
     // Motor 13
 	set_pos(13,35);
     // Motor 14

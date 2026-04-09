@@ -511,7 +511,7 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
   while (1)
   {
     //motortest_all(0);
-	  init_pos();
+	init_pos();
  80005c8:	f000 fe1a 	bl	8001200 <init_pos>
  80005cc:	e7fc      	b.n	80005c8 <main+0xd4>
  80005ce:	bf00      	nop
@@ -2572,8 +2572,8 @@ void init_pos(void){
  8001200:	b580      	push	{r7, lr}
  8001202:	af00      	add	r7, sp, #0
     // Motor 19
-	set_pos(19,90);
- 8001204:	215a      	movs	r1, #90	@ 0x5a
+	set_pos(19,96);
+ 8001204:	2160      	movs	r1, #96	@ 0x60
  8001206:	2013      	movs	r0, #19
  8001208:	f000 f83a 	bl	8001280 <set_pos>
     // Motor 1
@@ -2606,20 +2606,20 @@ void init_pos(void){
  8001234:	2128      	movs	r1, #40	@ 0x28
  8001236:	2006      	movs	r0, #6
  8001238:	f000 f822 	bl	8001280 <set_pos>
-    // Motor 9
-	//set_pos(9,90);
-    // Motor 10
-	//set_pos(10,90);
-    // Motor 11
-	set_pos(11,40);
- 800123c:	2128      	movs	r1, #40	@ 0x28
- 800123e:	200b      	movs	r0, #11
+    // Motor 7
+	set_pos(7,90);
+ 800123c:	215a      	movs	r1, #90	@ 0x5a
+ 800123e:	2007      	movs	r0, #7
  8001240:	f000 f81e 	bl	8001280 <set_pos>
-    // Motor 12
-	set_pos(12,40);
- 8001244:	2128      	movs	r1, #40	@ 0x28
- 8001246:	200c      	movs	r0, #12
+    // Motor 8
+	set_pos(8,90);
+ 8001244:	215a      	movs	r1, #90	@ 0x5a
+ 8001246:	2008      	movs	r0, #8
  8001248:	f000 f81a 	bl	8001280 <set_pos>
+    // Motor 11
+	//set_pos(11,40);
+    // Motor 12
+	//set_pos(12,40);
     // Motor 13
 	set_pos(13,35);
  800124c:	2123      	movs	r1, #35	@ 0x23
