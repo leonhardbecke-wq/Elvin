@@ -277,7 +277,7 @@ void init_pos(void){
     // Motor 6
 	set_pos(6,40);
     // Motor 7
-	set_pos(7,90);
+	set_pos(7,80);
     // Motor 8
 	set_pos(8,90);
     // Motor 9

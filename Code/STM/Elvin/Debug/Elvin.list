@@ -2607,8 +2607,8 @@ void init_pos(void){
  8001236:	2006      	movs	r0, #6
  8001238:	f000 f822 	bl	8001280 <set_pos>
     // Motor 7
-	set_pos(7,90);
- 800123c:	215a      	movs	r1, #90	@ 0x5a
+	set_pos(7,80);
+ 800123c:	2150      	movs	r1, #80	@ 0x50
  800123e:	2007      	movs	r0, #7
  8001240:	f000 f81e 	bl	8001280 <set_pos>
     // Motor 8
