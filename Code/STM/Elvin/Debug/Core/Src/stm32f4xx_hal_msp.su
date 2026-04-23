@@ -8,3 +8,5 @@
 ../Core/Src/stm32f4xx_hal_msp.c:318:6:HAL_TIM_Base_MspInit	48	static
 ../Core/Src/stm32f4xx_hal_msp.c:400:6:HAL_TIM_MspPostInit	72	static
 ../Core/Src/stm32f4xx_hal_msp.c:577:6:HAL_TIM_Base_MspDeInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:665:6:HAL_UART_MspInit	48	static
+../Core/Src/stm32f4xx_hal_msp.c:702:6:HAL_UART_MspDeInit	16	static

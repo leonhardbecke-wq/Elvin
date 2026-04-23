@@ -2814,3 +2814,21 @@ Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\Projects\Elvin\Code
 
 !ENTRY org.eclipse.cdt.core 1 0 2026-04-23 14:57:36.010
 !MESSAGE Indexed 'Elvin' (38 sources, 142 headers) in 4.38 sec: 16,878 declarations; 98,634 references; 1 unresolved inclusions; 92 syntax errors; 240 unresolved names (0.21%)
+!SESSION 2026-04-23 15:18:40.943 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=de_DE
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-04-23 15:18:57.189
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-23 15:18:57.192
+!MESSAGE Log4j2 initialized with config file C:\Projects\Elvin\Code\STM\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-23 15:19:09.479
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-23 15:19:20.565
+!MESSAGE Indexed 'Elvin' (38 sources, 143 headers) in 11.3 sec: 16,880 declarations; 98,638 references; 1 unresolved inclusions; 92 syntax errors; 240 unresolved names (0.21%)

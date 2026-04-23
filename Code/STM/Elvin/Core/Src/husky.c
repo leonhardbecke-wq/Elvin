@@ -1,5 +1,7 @@
 #include "husky.h"
 
+extern UART_HandleTypeDef huart3;
+
 
 uint8_t husky_knock(void)
 {
