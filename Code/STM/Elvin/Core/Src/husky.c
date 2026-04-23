@@ -53,10 +53,10 @@ uint8_t getx(HuskyBlock *block)
     if (block == NULL)
         return 0;
 
-    if (HAL_UART_Transmit(&huart2, req, sizeof(req), 100) != HAL_OK)
+    if (HAL_UART_Transmit(&huart3, req, sizeof(req), 100) != HAL_OK)
         return 0;
 
-    if (HAL_UART_Receive(&huart2, rx, 16, 200) != HAL_OK)
+    if (HAL_UART_Receive(&huart3, rx, 16, 200) != HAL_OK)
         return 0;
 
 
@@ -68,7 +68,7 @@ uint8_t getx(HuskyBlock *block)
     if (count == 0)
         return 0;
 
-    if (HAL_UART_Receive(&huart2, rx, 16, 200) != HAL_OK)
+    if (HAL_UART_Receive(&huart3, rx, 16, 200) != HAL_OK)
         return 0;
 
     if (rx[0] != 0x55 || rx[1] != 0xAA || rx[2] != 0x11 || rx[4] != 0x2A)
