@@ -163,10 +163,7 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
   {
 	//motortest_all(0);
 	//init_pos();
-	if (husky_knock()){
-		set_pos(4,70);
-		set_pos(4,50);
-	}
+	followface();
 
     /* USER CODE END WHILE */
     MX_USB_HOST_Process();

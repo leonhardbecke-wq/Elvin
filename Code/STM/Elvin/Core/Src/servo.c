@@ -1,10 +1,5 @@
-/*
- * servos.c
- *
- *  Created on: Apr 2, 2026
- *      Author: leonh
- */
 #include "servo.h"
+
 
 extern TIM_HandleTypeDef htim1;
 extern TIM_HandleTypeDef htim2;

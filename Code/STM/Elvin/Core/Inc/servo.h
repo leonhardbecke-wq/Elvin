@@ -2,6 +2,7 @@
 #define SERVO_H
 
 #include "stm32f4xx_hal.h"
+#include "main.h"
 
 void move(TIM_HandleTypeDef *htim, uint32_t channel,
           uint8_t angle_1, uint8_t angle_2, uint8_t inkrement);
