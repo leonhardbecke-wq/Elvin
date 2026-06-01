@@ -4,14 +4,6 @@
 
 extern UART_HandleTypeDef huart3;
 
-typedef struct
-{
-    uint16_t xCenter;
-    uint16_t yCenter;
-    uint16_t width;
-    uint16_t height;
-    uint16_t id;
-} HuskyBlock;
 
 
 uint8_t husky_knock(void)
@@ -88,7 +80,7 @@ void followface(void)
     HuskyBlock block;
     static uint8_t pos = 90;
 
-    if (Husky_RequestBlockAndReadX(&block))
+    if (getx(&block))
     {
         if (block.xCenter < 140)
         {
