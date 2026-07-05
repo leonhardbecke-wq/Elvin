@@ -1,5 +1,5 @@
 #include "gun.h"
-#include <stdlib.h>
+
 
 extern TIM_HandleTypeDef htim12;
 

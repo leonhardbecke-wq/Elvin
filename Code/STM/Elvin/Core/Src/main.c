@@ -171,8 +171,9 @@ HAL_TIM_PWM_Start(&htim12,TIM_CHANNEL_2);
 	//motortest_all(0);
 	//init_pos();
 	//followface();
-	  DC_Motor_SetSpeed(50);
-
+	//DC_Motor_SetSpeed(-50);
+	    HAL_GPIO_WritePin(GPIOD, GPIO_PIN_1, GPIO_PIN_SET);
+	    HAL_GPIO_WritePin(GPIOD, GPIO_PIN_2, GPIO_PIN_RESET);
     /* USER CODE END WHILE */
     MX_USB_HOST_Process();
 
