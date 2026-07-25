@@ -169,7 +169,7 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
 	//DC_Motor_SetSpeed(-50);
 	  	HAL_Delay(1000);
 	    HAL_GPIO_WritePin(GPIOD, GPIO_PIN_1, GPIO_PIN_SET);
-	    HAL_Delay(500);
+	    HAL_Delay(4000);
 	    HAL_GPIO_WritePin(GPIOD, GPIO_PIN_1, GPIO_PIN_RESET);
 	    HAL_Delay(500);
     /* USER CODE END WHILE */
