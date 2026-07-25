@@ -4,27 +4,27 @@
 extern TIM_HandleTypeDef htim12;
 
 
-void DC_Motor_SetSpeed(int8_t speed)
+void DC_Motor_SetPWM(uint8_t percent)
 {
-    if (speed > 100)  speed = 100;
-    if (speed < -100) speed = -100;
+    if (percent > 100)
+    {
+        percent = 100;
+    }
 
-    uint32_t pwm = (uint32_t)((abs(speed) * 49) / 100);
+    uint32_t compare = ((uint32_t)percent * 800U) / 100U;
 
-    if (speed > 0)
+    if (compare > 799U)
     {
-        __HAL_TIM_SET_COMPARE(&htim12, TIM_CHANNEL_1, pwm);
-        __HAL_TIM_SET_COMPARE(&htim12, TIM_CHANNEL_2, 0);
+        compare = 799U;
     }
-    else if (speed < 0)
-    {
-        __HAL_TIM_SET_COMPARE(&htim12, TIM_CHANNEL_1, 0);
-        __HAL_TIM_SET_COMPARE(&htim12, TIM_CHANNEL_2, pwm);
-    }
-    else
-    {
-        __HAL_TIM_SET_COMPARE(&htim12, TIM_CHANNEL_1, 0);
-        __HAL_TIM_SET_COMPARE(&htim12, TIM_CHANNEL_2, 0);
-    }
+
+    __HAL_TIM_SET_COMPARE(&htim12, TIM_CHANNEL_1, compare);
 }
 
+void shoot (void)
+{
+	DC_Motor_SetPWM(80);
+	HAL_Delay(500);
+	DC_Motor_SetPWM(0);
+	HAL_Delay(500);
+}
