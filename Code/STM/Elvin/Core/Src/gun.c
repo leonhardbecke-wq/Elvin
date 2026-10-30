@@ -23,8 +23,8 @@ void DC_Motor_SetPWM(uint8_t percent)
 
 void shoot (void)
 {
-	DC_Motor_SetPWM(60); /* min 60 */
-	HAL_Delay(1000);
-	DC_Motor_SetPWM(0);
+	HAL_GPIO_WritePin(GPIOD, GPIO_PIN_3, GPIO_PIN_SET);
+	HAL_Delay(1500);
+	HAL_GPIO_WritePin(GPIOD, GPIO_PIN_3, GPIO_PIN_RESET);
 	HAL_Delay(500);
 }

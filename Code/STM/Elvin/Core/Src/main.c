@@ -162,6 +162,7 @@ HAL_TIM_PWM_Start(&htim9,TIM_CHANNEL_1);
 
 HAL_TIM_PWM_Start(&htim12,TIM_CHANNEL_1);
 
+
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -1004,6 +1005,14 @@ static void MX_GPIO_Init(void)
   HAL_GPIO_Init(MEMS_INT2_GPIO_Port, &GPIO_InitStruct);
 
   /* USER CODE BEGIN MX_GPIO_Init_2 */
+
+  HAL_GPIO_WritePin(GPIOD, GPIO_PIN_3, GPIO_PIN_RESET);
+
+  GPIO_InitStruct.Pin = GPIO_PIN_3;
+  GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+  HAL_GPIO_Init(GPIOD, &GPIO_InitStruct);
 
   /* USER CODE END MX_GPIO_Init_2 */
 }
