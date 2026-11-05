@@ -172,7 +172,8 @@ HAL_TIM_PWM_Start(&htim12,TIM_CHANNEL_1);
 	//motortest_all(0);
 	//init_pos();
 	//followface();
-	  shoot();
+	// shoot();
+	shootface();
     /* USER CODE END WHILE */
     MX_USB_HOST_Process();
 

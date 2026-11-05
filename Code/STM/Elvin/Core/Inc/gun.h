@@ -7,6 +7,6 @@
 void DC_Motor_SetPWM(uint8_t percent);
 
 void shoot (void);
-
+void shootface (void);
 
 #endif /* INC_GUN_H_ */
