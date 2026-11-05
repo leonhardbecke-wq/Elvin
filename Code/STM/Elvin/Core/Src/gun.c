@@ -1,4 +1,5 @@
 #include "gun.h"
+#include "husky.h"
 #include "servo.h"
 #include <string.h>
 
@@ -35,12 +36,12 @@ void shootface(void)
 {
     HuskyBlock block;
     static uint8_t pos = 90;
-    static uint8_t cnter_dtct = 0;
-    static uint8_t cnter_ndtct = 0;
+    static uint8_t cntr_dtct = 0;
+    static uint8_t cntr_ndtct = 0;
 
     if (getx(&block))
     {
-    	counter ++;
+    	cntr_dtct ++;
         if (block.xCenter < 140)
         {
             if (pos <= 175)
@@ -61,49 +62,18 @@ void shootface(void)
         {
             set_pos(19, pos);
         }
-        if (cnter_dtct>20){
+        if (cntr_dtct>20){
         	HAL_GPIO_WritePin(GPIOD, GPIO_PIN_3, GPIO_PIN_SET);
         }
-        else {
-        	cnter_ndtct++;
-			if (cntr_ndtct>5){
-				HAL_GPIO_WritePin(GPIOD, GPIO_PIN_3, GPIO_PIN_RESET);
-				cnter_dtct = 0;
-			}
-        }
-
-
-
-
-
-
-        ,
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     }
     else
     {
-        // nichts erkannt
+        cntr_ndtct++;
+		if (cntr_ndtct>20){
+			HAL_GPIO_WritePin(GPIOD, GPIO_PIN_3, GPIO_PIN_RESET);
+			cntr_dtct = 0;
+            cntr_ndtct = 0;
+			}
     }
 }
+
