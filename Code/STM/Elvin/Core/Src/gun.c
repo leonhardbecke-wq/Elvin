@@ -42,6 +42,8 @@ void shootface(void)
     if (getx(&block))
     {
     	cntr_dtct ++;
+    	set_pos(2, 140);
+    	set_pos(6, 50);
         if (block.xCenter < 140)
         {
             if (pos <= 175)
@@ -62,17 +64,19 @@ void shootface(void)
         {
             set_pos(19, pos);
         }
-        if (cntr_dtct>20){
+        if (cntr_dtct>5){
         	HAL_GPIO_WritePin(GPIOD, GPIO_PIN_3, GPIO_PIN_SET);
         }
     }
     else
     {
         cntr_ndtct++;
-		if (cntr_ndtct>20){
+		if (cntr_ndtct>200){
 			HAL_GPIO_WritePin(GPIOD, GPIO_PIN_3, GPIO_PIN_RESET);
 			cntr_dtct = 0;
             cntr_ndtct = 0;
+            set_pos(6, 40);
+            set_pos(2, 40);
 			}
     }
 }
