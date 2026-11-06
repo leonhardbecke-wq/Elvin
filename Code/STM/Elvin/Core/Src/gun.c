@@ -75,6 +75,7 @@ void shootface(void)
 			HAL_GPIO_WritePin(GPIOD, GPIO_PIN_3, GPIO_PIN_RESET);
 			cntr_dtct = 0;
             cntr_ndtct = 0;
+            set_pos(19, 90);
             set_pos(6, 40);
             set_pos(2, 40);
 			}
