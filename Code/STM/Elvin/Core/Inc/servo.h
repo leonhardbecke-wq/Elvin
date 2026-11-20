@@ -17,6 +17,12 @@ void motortest_all(uint8_t motornumber);
 
 void set_pos(uint8_t motor_id, uint8_t angle);
 
-void init_pos(void);
+void set_pos_slow(uint8_t motor_id, uint8_t angl_strt, uint8_t angl_stop, uint8_t angl_incrmt, uint8_t timestep);
+
+void set_pos_slow_parallel(uint8_t motor_id[],
+                           uint8_t angl_strt[],
+                           uint8_t angl_stop[],
+                           uint8_t angl_incrmt,
+                           uint8_t timestep);
 
 #endif

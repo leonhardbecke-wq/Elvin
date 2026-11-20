@@ -18,6 +18,7 @@
 #include "servo.h"
 #include "husky.h"
 #include "gun.h"
+#include "moves.h"
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
@@ -173,7 +174,8 @@ HAL_TIM_PWM_Start(&htim12,TIM_CHANNEL_1);
 	//init_pos();
 	//followface();
 	// shoot();
-	shootface();
+	//shootface();
+	  walk();
     /* USER CODE END WHILE */
     MX_USB_HOST_Process();
 

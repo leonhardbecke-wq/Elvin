@@ -46,17 +46,17 @@ void shootface(void)
     	set_pos(6, 50);
         if (block.xCenter < 140)
         {
-            if (pos <= 175)
+            if (pos <= 170)
             {
-                pos += 5;
+                pos += 10;
             }
             set_pos(19, pos);
         }
         else if (block.xCenter > 180)
         {
-            if (pos >= 5)
+            if (pos >= 10)
             {
-                pos -= 5;
+                pos -= 10;
             }
             set_pos(19, pos);
         }

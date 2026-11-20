@@ -256,47 +256,7 @@ void motortest_all (uint8_t motornumber){
 	}
 }
 
-void init_pos(void){
-    // Motor 19
-	set_pos(19,96);
-    // Motor 1
-	set_pos(1,170);
-    // Motor 2
-	set_pos(2,40);
-    // Motor 3
-	set_pos(3,150);
-    // Motor 4
-	set_pos(4,50);
-    // Motor 5
-	set_pos(5,180);
-    // Motor 6
-	set_pos(6,40);
-    // Motor 7
-	set_pos(7,80);
-    // Motor 8
-	set_pos(8,90);
-    // Motor 9
-	//set_pos(9,90);
-    // Motor 10
-	//set_pos(10,90);
-    // Motor 11
-	//set_pos(11,40);
-    // Motor 12
-	//set_pos(12,40);
-    // Motor 13
-	set_pos(13,35);
-    // Motor 14
-	set_pos(14,160);
-    // Motor 15
-	set_pos(15,40);
-    // Motor 16
-	set_pos(16,165);
-    // Motor 17
-	set_pos(17,105);
-    // Motor 18
-	set_pos(18,105);
 
-}
 
 void set_pos(uint8_t motor_id, uint8_t angle)
 	{
@@ -315,4 +275,69 @@ void set_pos(uint8_t motor_id, uint8_t angle)
 	    );
         HAL_Delay(200);
 	}
+
+void set_pos_slow(uint8_t motor_id, uint8_t angl_strt, uint8_t angl_stop, uint8_t angl_incrmt, uint8_t timestep) {
+
+	if (angl_incrmt == 0 || ((angl_stop - angl_strt) % angl_incrmt != 0)) {
+		Error_Handler();
+		return;
+	}
+
+	uint8_t position = angl_strt;
+	set_pos(motor_id, position);
+	HAL_Delay(timestep);
+
+	while (position != angl_stop) {
+		if (position < angl_stop) {
+			position += angl_incrmt;
+		} else {
+			position -= angl_incrmt;
+		}
+		set_pos(motor_id, position);
+		HAL_Delay(timestep);
+	}
+}
+
+void set_pos_slow_parallel(uint8_t motor_id[],
+                           uint8_t angl_strt[],
+                           uint8_t angl_stop[],
+                           uint8_t angl_incrmt,
+                           uint8_t timestep) {
+
+	uint8_t position[4];
+
+	for (uint8_t i = 0; i < 4; i++) {
+		if (angl_incrmt == 0 || ((angl_stop[i] - angl_strt[i]) % angl_incrmt != 0)) {
+			Error_Handler();
+			return;
+		}
+		position[i] = angl_strt[i];
+		set_pos(motor_id[i], position[i]);
+	}
+
+	HAL_Delay(timestep);
+
+	uint8_t done = 0;
+	while (!done) {
+		done = 1;
+
+		for (uint8_t i = 0; i < 4; i++) {
+			if (position[i] < angl_stop[i]) {
+				position[i] += angl_incrmt;
+				set_pos(motor_id[i], position[i]);
+				done = 0;
+			} else if (position[i] > angl_stop[i]) {
+				position[i] -= angl_incrmt;
+				set_pos(motor_id[i], position[i]);
+				done = 0;
+			}
+		}
+
+		if (!done) {
+			HAL_Delay(timestep);
+		}
+	}
+}
+
+
 
